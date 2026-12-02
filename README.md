@@ -35,7 +35,7 @@ ln -sf bughunt-cli/bughunt bughunt
 
 ```bash
 # Scan a remote Git repository
-bughunt https://github.com/UranophileLab/RPhone.git
+bughunt https://github.com/UranophileLab/.git
 
 # Or using the root symlink
 ./bughunt https://github.com/user/repo.git
